@@ -23,6 +23,12 @@ android {
     }
 }
 
+repositories {
+    mavenCentral()
+    maven { url 'https://jitpack.io' }   // ⚠️ Necessário para PedroPathing
+}
+
 dependencies {
     implementation project(':FtcRobotController')
+    implementation 'com.github.Eeshwar-Krishnan:PedroPathing:v2.1.3'
 }
